@@ -1,3 +1,5 @@
+![Ask Taimoor](github-banner.png)
+
 # Hi, I'm Taimoor 👋
 
 **WordPress & Divi plugin developer.** I build Divi 4 and Divi 5 modules and plugins, and I port Divi 4 plugins to Divi 5. I also build the services around them: cloud APIs, AI tools and browser extensions.
